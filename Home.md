@@ -5,3 +5,11 @@ Items of discussion:
 1. Technologies and Frameworks used for the front-end and the back-end.
 2. Planning for the 1st and 2nd sprint.
 3. Assignment of tasks throughout the team. 
+
+February 7th - Duration: 60 min - We had a team meeting at 6:00 PM at Concordia University. All of the members were present as we separated the tasks for the second sprint.
+Nafisa: Creation of the login page (React)
+Phong: Creation of a session 
+Sebastien: Creation of an account in the database
+Cheikh: Implementation of Amazon Web Services (AWS)
+David: Implementation of an image box (Picture, Comment and Likes)
+Julien: Creation of a user profile page
