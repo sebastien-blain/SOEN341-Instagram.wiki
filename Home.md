@@ -15,3 +15,5 @@ David: Implementation of an image box (Picture, Comment and Likes)
 Julien: Creation of a user profile page
 
 March 2nd - Duration: 60 min - We had a team meeting at 8:30 PM at Concordia University. Members who could not be present physically were present by video chat. The topics discussed during the meeting were the finalization of the remaining tasks for the project. One of those tasks being the saving of the uploaded pictures. Ways of completing this tasks were being brainstormed by the members. The main idea was to save the pictures using an S3 bucket with Amazon Web Services.
+
+March 4th - Duration: 15 min - Quick meeting. Topic at hand was the use of Amazon Web Services and S3 in the project. The team came to the conclusion that the use of these programs were too complicated and decided to resort to converting images to base-64 as a storing method.
